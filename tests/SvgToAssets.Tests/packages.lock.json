@@ -300,7 +300,7 @@
           "DotNext": "[6.7.2, )",
           "DotNext.IO": "[6.7.2, )",
           "DotNext.Threading": "[6.7.2, )",
-          "Meziantou.Framework.ByteSize": "[5.0.4, )",
+          "Meziantou.Framework.ByteSize": "[5.0.5, )",
           "Meziantou.Framework.FullPath": "[3.0.14, )",
           "Meziantou.Framework.Globbing": "[5.0.7, )",
           "Meziantou.Framework.Slug": "[2.0.3, )",
@@ -349,9 +349,9 @@
       },
       "Meziantou.Framework.ByteSize": {
         "type": "CentralTransitive",
-        "requested": "[5.0.4, )",
-        "resolved": "5.0.4",
-        "contentHash": "9TYBjUAAdArQne2hwibxtHubRw8mLAc7eMZqm/wWo3zx1vYscxPFeDvGTOHbIotq9PREd/90v4axzQmjCsUuJQ=="
+        "requested": "[5.0.5, )",
+        "resolved": "5.0.5",
+        "contentHash": "MVe5KFSwhizHW1Pr/07Cq0sowLrgjhBXsc6muQof9aKHboEnArP8DCApTs4ja9IKevh+2BsVxV+vBTpeFVE5Pg=="
       },
       "Meziantou.Framework.FullPath": {
         "type": "CentralTransitive",
