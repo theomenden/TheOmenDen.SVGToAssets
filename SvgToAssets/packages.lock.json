@@ -37,9 +37,9 @@
       },
       "Meziantou.Framework.ByteSize": {
         "type": "Direct",
-        "requested": "[5.0.4, )",
-        "resolved": "5.0.4",
-        "contentHash": "9TYBjUAAdArQne2hwibxtHubRw8mLAc7eMZqm/wWo3zx1vYscxPFeDvGTOHbIotq9PREd/90v4axzQmjCsUuJQ=="
+        "requested": "[5.0.5, )",
+        "resolved": "5.0.5",
+        "contentHash": "MVe5KFSwhizHW1Pr/07Cq0sowLrgjhBXsc6muQof9aKHboEnArP8DCApTs4ja9IKevh+2BsVxV+vBTpeFVE5Pg=="
       },
       "Meziantou.Framework.FullPath": {
         "type": "Direct",
